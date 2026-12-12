@@ -1,0 +1,9 @@
+{
+  "url": "https://maimcpext.worldbank.org/ext/data360/mcp",
+  "method": "POST",
+  "http_status": "200",
+  "curl_exit_code": 0,
+  "stderr": "",
+  "retrieved_utc": "2026-12-12T14:34:02.939472+00:00",
+  "body_sha256": "5d7037e40f0403c5328580f02796c7ced45a3de1d31c9a5fdf0d40304b15d392"
+}

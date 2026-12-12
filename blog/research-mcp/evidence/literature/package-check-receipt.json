@@ -1,0 +1,29 @@
+{
+  "check_date": "2026-12-12",
+  "scope": "offline packaging check only; no raw responses, no network",
+  "copied_files": [
+    "code/literature-check.py",
+    "code/literature-canonical.json",
+    "code/literature-fixtures.json"
+  ],
+  "raw_response_files_copied": 0,
+  "result_equal_to_previous": true,
+  "fixture_checks_passed": 7,
+  "references_checked": 7,
+  "status_counts": {
+    "MATCH": 2,
+    "YEAR_MISMATCH": 1,
+    "TITLE_MISMATCH": 1,
+    "TITLE_AND_YEAR_MISMATCH": 1,
+    "DOI_FORMAT_ERROR": 1,
+    "NOT_IN_CACHE": 1
+  },
+  "exit_code": 0,
+  "stdout": "R01: MATCH\nR02: YEAR_MISMATCH\nR03: TITLE_MISMATCH\nR04: TITLE_AND_YEAR_MISMATCH\nR05: DOI_FORMAT_ERROR\nR06: MATCH\nR07: NOT_IN_CACHE\n教学样例检查：7/7 符合预期\n全文支持程度：本程序未检查\n",
+  "canonical_fields_used": [
+    "doi",
+    "title",
+    "year",
+    "source_url"
+  ]
+}

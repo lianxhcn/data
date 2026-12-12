@@ -1,0 +1,21 @@
+﻿command,status,package,source_type,install_spec,candidates,evidence,mentions,files,first_location,first_snippet
+about,resolved,,builtin,,,builtins.json,1,stata-auto-demo.do,stata-auto-demo.do:16,about
+args,resolved,,builtin,,,builtins.json,1,stata-auto-demo.do,stata-auto-demo.do:9,args outdir
+assert,resolved,,builtin,,,builtins.json,3,stata-auto-demo.do,stata-auto-demo.do:21,assert _N == 74
+clear,resolved,,builtin,,,builtins.json,1,stata-auto-demo.do,stata-auto-demo.do:2,clear all
+describe,resolved,,builtin,,,builtins.json,1,stata-auto-demo.do,stata-auto-demo.do:22,describe price mpg weight
+display,resolved,,builtin,,,builtins.json,3,stata-auto-demo.do,stata-auto-demo.do:17,"display ""Working directory: `c(pwd)'"""
+estimates,resolved,,builtin,,,builtins.json,1,stata-auto-demo.do,stata-auto-demo.do:32,"estimates save `""`outdir'/auto-ols.ster""', replace"
+export,resolved,,builtin,,,builtins.json,1,stata-auto-demo.do,stata-auto-demo.do:55,"export delimited make price mpg weight estimation_sample fitted_price residual using `""`outdir'/auto-analysis.csv""', replace"
+file,resolved,,builtin,,,builtins.json,10,stata-auto-demo.do,stata-auto-demo.do:39,"file open `btab' using `""`outdir'/auto-coefficients.csv""', write text replace"
+foreach,resolved,,builtin,,,builtins.json,1,stata-auto-demo.do,stata-auto-demo.do:41,foreach term in mpg weight _cons
+generate,resolved,,builtin,,,builtins.json,1,stata-auto-demo.do,stata-auto-demo.do:33,generate byte estimation_sample = e(sample)
+if,resolved,,builtin,,,builtins.json,1,stata-auto-demo.do,stata-auto-demo.do:10,"if `""`outdir'""' == """" local outdir ""stata-output"""
+log,resolved,,builtin,,,builtins.json,3,stata-auto-demo.do,stata-auto-demo.do:14,log close mcpdemo
+mkdir,resolved,,builtin,,,builtins.json,1,stata-auto-demo.do,stata-auto-demo.do:11,"mkdir `""`outdir'""'"
+predict,resolved,,builtin,,,builtins.json,2,stata-auto-demo.do,stata-auto-demo.do:34,"predict double fitted_price if estimation_sample, xb"
+regress,resolved,,builtin,,,builtins.json,1,stata-auto-demo.do,stata-auto-demo.do:27,regress price mpg weight
+set,resolved,,builtin,,,builtins.json,1,stata-auto-demo.do,stata-auto-demo.do:3,set more off
+summarize,resolved,,builtin,,,builtins.json,1,stata-auto-demo.do,stata-auto-demo.do:23,summarize price mpg weight
+sysuse,resolved,,builtin,,,builtins.json,1,stata-auto-demo.do,stata-auto-demo.do:20,"sysuse ""auto.dta"", clear"
+tempname,resolved,,builtin,,,builtins.json,2,stata-auto-demo.do,stata-auto-demo.do:38,tempname btab

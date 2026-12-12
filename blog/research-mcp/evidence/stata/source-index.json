@@ -1,0 +1,43 @@
+{
+  "access_date": "2026-12-12",
+  "repository": "https://github.com/hanlulong/stata-mcp",
+  "commit_sha": "5b053cb63e7dfaa095a495fc8fc45683530b213b",
+  "files": [
+    {
+      "path": "README.md",
+      "sha": "e5882f73787ff5e5e87fe4e185421aa87a400b8e",
+      "url": "https://github.com/hanlulong/stata-mcp/blob/5b053cb63e7dfaa095a495fc8fc45683530b213b/README.md",
+      "characters": 29603
+    },
+    {
+      "path": "package.json",
+      "sha": "b58770b39da9e48953e17c466f84f19ad085cb8c",
+      "url": "https://github.com/hanlulong/stata-mcp/blob/5b053cb63e7dfaa095a495fc8fc45683530b213b/package.json",
+      "characters": 12388
+    },
+    {
+      "path": "pyproject.toml",
+      "sha": "1ebc6e53e1438e93e44ee50b7ab4d4fc22004eed",
+      "url": "https://github.com/hanlulong/stata-mcp/blob/5b053cb63e7dfaa095a495fc8fc45683530b213b/pyproject.toml",
+      "characters": 2047
+    },
+    {
+      "path": "docs/troubleshooting.md",
+      "sha": "3fda6454dc89120e055eb105c57452d3e4b76b69",
+      "url": "https://github.com/hanlulong/stata-mcp/blob/5b053cb63e7dfaa095a495fc8fc45683530b213b/docs/troubleshooting.md",
+      "characters": 4344
+    },
+    {
+      "path": "src/api_models.py",
+      "sha": "4c35f32c74f8bbedba98b9df3b5a2b8157fd3ea8",
+      "url": "https://github.com/hanlulong/stata-mcp/blob/5b053cb63e7dfaa095a495fc8fc45683530b213b/src/api_models.py",
+      "characters": 4837
+    },
+    {
+      "path": "src/stata_mcp_server.py",
+      "sha": "447fadd9f0ca132228ba450da6de2794a3294289",
+      "url": "https://github.com/hanlulong/stata-mcp/blob/5b053cb63e7dfaa095a495fc8fc45683530b213b/src/stata_mcp_server.py",
+      "characters": 270282
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "fred-cpi",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL&cosd=2019-01-01&coed=2024-12-31",
+  "method": "GET",
+  "time_utc": "2026-12-12T14:29:15.421174+00:00",
+  "http_status": "200",
+  "exit_code": 0,
+  "stderr": "",
+  "bytes": 1394,
+  "sha256": "37654b91d1f7b3ce6a13938f86e30d5db23754457b479584e345d267580c15d4",
+  "preview": "observation_date,CPIAUCSL\n2019-01-01,252.561\n2019-02-01,253.319\n2019-03-01,254.277\n2019-04-01,255.233\n2019-05-01,255.296\n2019-06-01,255.213\n2019-07-01,255.802\n2019-08-01,256.036\n2019-09-01,256.430\n201"
+}

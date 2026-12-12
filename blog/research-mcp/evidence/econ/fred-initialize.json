@@ -1,0 +1,12 @@
+{
+  "name": "fred-initialize",
+  "url": "https://mcp.stlouisfed.org",
+  "method": "POST",
+  "time_utc": "2026-12-12T14:29:06.761602+00:00",
+  "http_status": "401",
+  "exit_code": 0,
+  "stderr": "",
+  "bytes": 0,
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "preview": ""
+}

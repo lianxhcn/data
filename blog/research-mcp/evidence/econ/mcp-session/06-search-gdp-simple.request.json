@@ -1,0 +1,14 @@
+{
+  "jsonrpc": "2.0",
+  "id": 5,
+  "method": "tools/call",
+  "params": {
+    "name": "data360_search_indicators",
+    "arguments": {
+      "query": "GDP per capita",
+      "required_country": "CHN;IND",
+      "limit": 4,
+      "database": "wdi"
+    }
+  }
+}

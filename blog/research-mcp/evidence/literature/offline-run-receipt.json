@@ -1,0 +1,10 @@
+{
+  "command": "python mcp-series/code/literature-check.py",
+  "workdir": "/workspace/scratch/3430f02d78ef",
+  "executed_date": "2026-12-12",
+  "python_version": "3.12.16",
+  "exit_code": 0,
+  "stdout": "R01: MATCH\nR02: YEAR_MISMATCH\nR03: TITLE_MISMATCH\nR04: TITLE_AND_YEAR_MISMATCH\nR05: DOI_FORMAT_ERROR\nR06: MATCH\nR07: NOT_IN_CACHE\n教学样例检查：7/7 符合预期\n全文支持程度：本程序未检查\n",
+  "test_type": "offline synthetic fixture check against real Crossref metadata",
+  "boundary": "No MCP call, Zotero library connection, or automatic full-text support assessment."
+}

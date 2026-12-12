@@ -1,0 +1,176 @@
+[
+  {
+    "method": "initialize",
+    "result": {
+      "meta": null,
+      "protocolVersion": "2025-11-25",
+      "capabilities": {
+        "experimental": {},
+        "logging": null,
+        "prompts": {
+          "listChanged": false
+        },
+        "resources": {
+          "subscribe": false,
+          "listChanged": false
+        },
+        "tools": {
+          "listChanged": false
+        },
+        "completions": null,
+        "tasks": null
+      },
+      "serverInfo": {
+        "name": "research-demo",
+        "title": null,
+        "version": "1.29.0",
+        "websiteUrl": null,
+        "icons": null
+      },
+      "instructions": null
+    }
+  },
+  {
+    "method": "tools/list",
+    "result": {
+      "meta": null,
+      "nextCursor": null,
+      "tools": [
+        {
+          "name": "summarize_dataset",
+          "title": null,
+          "description": "审计教学数据 demo-sales 的 sales 或 cost 列，返回缺失数、均值与输入指纹。",
+          "inputSchema": {
+            "properties": {
+              "dataset_id": {
+                "title": "Dataset Id",
+                "type": "string"
+              },
+              "column": {
+                "default": "sales",
+                "title": "Column",
+                "type": "string"
+              }
+            },
+            "required": [
+              "dataset_id"
+            ],
+            "title": "summarize_datasetArguments",
+            "type": "object"
+          },
+          "outputSchema": null,
+          "icons": null,
+          "annotations": {
+            "title": null,
+            "readOnlyHint": true,
+            "destructiveHint": false,
+            "idempotentHint": null,
+            "openWorldHint": null
+          },
+          "meta": null,
+          "execution": null
+        }
+      ]
+    }
+  },
+  {
+    "method": "tools/call",
+    "column": "sales",
+    "result": {
+      "meta": null,
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"dataset_id\": \"demo-sales\",\n  \"column\": \"sales\",\n  \"n_rows\": 6,\n  \"n_observed\": 5,\n  \"n_missing\": 1,\n  \"mean\": 18.0,\n  \"min\": 10.0,\n  \"max\": 30.0,\n  \"unit\": \"教学单位\",\n  \"source_type\": \"teaching_constructed\",\n  \"input_sha256\": \"f565c9bdcc15434d0e0c8565dadcf25efccab730d4a64ee561ab4cfc84b05504\"\n}",
+          "annotations": null,
+          "meta": null
+        }
+      ],
+      "structuredContent": null,
+      "isError": false
+    }
+  },
+  {
+    "method": "tools/call",
+    "column": "cost",
+    "result": {
+      "meta": null,
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"dataset_id\": \"demo-sales\",\n  \"column\": \"cost\",\n  \"n_rows\": 6,\n  \"n_observed\": 6,\n  \"n_missing\": 0,\n  \"mean\": 12.5,\n  \"min\": 8.0,\n  \"max\": 20.0,\n  \"unit\": \"教学单位\",\n  \"source_type\": \"teaching_constructed\",\n  \"input_sha256\": \"f565c9bdcc15434d0e0c8565dadcf25efccab730d4a64ee561ab4cfc84b05504\"\n}",
+          "annotations": null,
+          "meta": null
+        }
+      ],
+      "structuredContent": null,
+      "isError": false
+    }
+  },
+  {
+    "method": "tools/call",
+    "case": "unknown_dataset",
+    "result": {
+      "meta": null,
+      "content": [
+        {
+          "type": "text",
+          "text": "Error executing tool summarize_dataset: 未知数据集。允许值: demo-sales",
+          "annotations": null,
+          "meta": null
+        }
+      ],
+      "structuredContent": null,
+      "isError": true
+    }
+  },
+  {
+    "method": "tools/call",
+    "case": "unknown_column",
+    "result": {
+      "meta": null,
+      "content": [
+        {
+          "type": "text",
+          "text": "Error executing tool summarize_dataset: 未知数值列。允许值: sales, cost",
+          "annotations": null,
+          "meta": null
+        }
+      ],
+      "structuredContent": null,
+      "isError": true
+    }
+  },
+  {
+    "method": "resources/read",
+    "result": {
+      "meta": null,
+      "contents": [
+        {
+          "uri": "dataset://demo-sales/dictionary",
+          "mimeType": "text/plain",
+          "meta": null,
+          "text": "{\"dataset_id\": \"demo-sales\", \"source_type\": \"teaching_constructed\", \"unit_of_observation\": \"store-month\", \"store\": \"虚构商店 A 或 B\", \"month\": \"月份字符串 YYYY-MM\", \"sales\": \"销售额，教学单位；空白为缺失值，不能补零\", \"cost\": \"成本，教学单位\"}"
+        }
+      ]
+    }
+  },
+  {
+    "method": "prompts/get",
+    "result": {
+      "meta": null,
+      "description": "给出汇报审计结果的模板，不代替数据计算。",
+      "messages": [
+        {
+          "role": "user",
+          "content": {
+            "type": "text",
+            "text": "请调用 summarize_dataset，报告样本量、非缺失数、缺失数和均值，注明这是教学构造数据，并保留 input_sha256。",
+            "annotations": null,
+            "meta": null
+          }
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "dataset_id": "demo-sales",
+  "column": "cost",
+  "n_rows": 6,
+  "n_observed": 6,
+  "n_missing": 0,
+  "mean": 12.5,
+  "min": 8.0,
+  "max": 20.0,
+  "unit": "教学单位",
+  "source_type": "teaching_constructed",
+  "input_sha256": "f565c9bdcc15434d0e0c8565dadcf25efccab730d4a64ee561ab4cfc84b05504"
+}

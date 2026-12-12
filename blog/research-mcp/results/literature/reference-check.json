@@ -1,0 +1,132 @@
+{
+  "input_type": "教学构造的引用输入，包含人为注入的错误；不是模型生成文献的统计样本",
+  "method": "offline_doi_title_year_comparison",
+  "canonical_records": 2,
+  "references_checked": 7,
+  "status_counts": {
+    "MATCH": 2,
+    "YEAR_MISMATCH": 1,
+    "TITLE_MISMATCH": 1,
+    "TITLE_AND_YEAR_MISMATCH": 1,
+    "DOI_FORMAT_ERROR": 1,
+    "NOT_IN_CACHE": 1
+  },
+  "fixture_checks_passed": 7,
+  "fixture_checks": [
+    {
+      "id": "R01",
+      "expected": "MATCH",
+      "actual": "MATCH",
+      "passed": true
+    },
+    {
+      "id": "R02",
+      "expected": "YEAR_MISMATCH",
+      "actual": "YEAR_MISMATCH",
+      "passed": true
+    },
+    {
+      "id": "R03",
+      "expected": "TITLE_MISMATCH",
+      "actual": "TITLE_MISMATCH",
+      "passed": true
+    },
+    {
+      "id": "R04",
+      "expected": "TITLE_AND_YEAR_MISMATCH",
+      "actual": "TITLE_AND_YEAR_MISMATCH",
+      "passed": true
+    },
+    {
+      "id": "R05",
+      "expected": "DOI_FORMAT_ERROR",
+      "actual": "DOI_FORMAT_ERROR",
+      "passed": true
+    },
+    {
+      "id": "R06",
+      "expected": "MATCH",
+      "actual": "MATCH",
+      "passed": true
+    },
+    {
+      "id": "R07",
+      "expected": "NOT_IN_CACHE",
+      "actual": "NOT_IN_CACHE",
+      "passed": true
+    }
+  ],
+  "results": [
+    {
+      "id": "R01",
+      "normalized_doi": "10.3368/jhr.50.2.317",
+      "status": "MATCH",
+      "details": [
+        "DOI、规范化题名及出版年与缓存一致"
+      ],
+      "source_url": "https://api.crossref.org/works/10.3368/jhr.50.2.317",
+      "fulltext_support": "NOT_ASSESSED"
+    },
+    {
+      "id": "R02",
+      "normalized_doi": "10.3368/jhr.50.2.317",
+      "status": "YEAR_MISMATCH",
+      "details": [
+        "年份不同；本例采用的出版年为：2015"
+      ],
+      "source_url": "https://api.crossref.org/works/10.3368/jhr.50.2.317",
+      "fulltext_support": "NOT_ASSESSED"
+    },
+    {
+      "id": "R03",
+      "normalized_doi": "10.3368/jhr.50.2.317",
+      "status": "TITLE_MISMATCH",
+      "details": [
+        "题名不同；缓存题名为：A Practitioner’s Guide to Cluster-Robust Inference"
+      ],
+      "source_url": "https://api.crossref.org/works/10.3368/jhr.50.2.317",
+      "fulltext_support": "NOT_ASSESSED"
+    },
+    {
+      "id": "R04",
+      "normalized_doi": "10.1257/jep.31.2.87",
+      "status": "TITLE_AND_YEAR_MISMATCH",
+      "details": [
+        "题名不同；缓存题名为：Machine Learning: An Applied Econometric Approach",
+        "年份不同；本例采用的出版年为：2017"
+      ],
+      "source_url": "https://api.crossref.org/works/10.1257/jep.31.2.87",
+      "fulltext_support": "NOT_ASSESSED"
+    },
+    {
+      "id": "R05",
+      "normalized_doi": "not-a-doi",
+      "status": "DOI_FORMAT_ERROR",
+      "details": [
+        "不符合本例采用的常见 DOI 字符串格式"
+      ],
+      "source_url": "",
+      "fulltext_support": "NOT_ASSESSED"
+    },
+    {
+      "id": "R06",
+      "normalized_doi": "10.3368/jhr.50.2.317",
+      "status": "MATCH",
+      "details": [
+        "DOI、规范化题名及出版年与缓存一致"
+      ],
+      "source_url": "https://api.crossref.org/works/10.3368/jhr.50.2.317",
+      "fulltext_support": "NOT_ASSESSED"
+    },
+    {
+      "id": "R07",
+      "normalized_doi": "10.0000/teaching-unverified",
+      "status": "NOT_IN_CACHE",
+      "details": [
+        "本文缓存未收录，须在线查证；不能判定为不存在"
+      ],
+      "source_url": "",
+      "fulltext_support": "NOT_ASSESSED"
+    }
+  ]
+}

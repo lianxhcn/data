@@ -1,0 +1,61 @@
+{
+  "input_type": "教学构造的引用输入，包含人为注入的错误；不是模型生成文献的统计样本",
+  "references": [
+    {
+      "id": "R01",
+      "doi": "10.3368/jhr.50.2.317",
+      "title": "A Practitioner’s Guide to Cluster-Robust Inference",
+      "year": 2015,
+      "construction": "正确基准条目",
+      "expected_status": "MATCH"
+    },
+    {
+      "id": "R02",
+      "doi": "10.3368/jhr.50.2.317",
+      "title": "A Practitioner’s Guide to Cluster-Robust Inference",
+      "year": 2016,
+      "construction": "将出版年人为改为 2016",
+      "expected_status": "YEAR_MISMATCH"
+    },
+    {
+      "id": "R03",
+      "doi": "10.3368/jhr.50.2.317",
+      "title": "Unbiased Causal Estimation with Clustered Standard Errors",
+      "year": 2015,
+      "construction": "将真实 DOI 配上教学构造的错误题名",
+      "expected_status": "TITLE_MISMATCH"
+    },
+    {
+      "id": "R04",
+      "doi": "10.1257/jep.31.2.87",
+      "title": "A Practitioner’s Guide to Cluster-Robust Inference",
+      "year": 2015,
+      "construction": "将 Cameron-Miller 的题名及年份配上 Mullainathan-Spiess 的真实 DOI",
+      "expected_status": "TITLE_AND_YEAR_MISMATCH"
+    },
+    {
+      "id": "R05",
+      "doi": "not-a-doi",
+      "title": "A Practitioner’s Guide to Cluster-Robust Inference",
+      "year": 2015,
+      "construction": "教学构造的格式错误",
+      "expected_status": "DOI_FORMAT_ERROR"
+    },
+    {
+      "id": "R06",
+      "doi": " HTTPS://DOI.ORG/10.3368/JHR.50.2.317 ",
+      "title": "A Practitioner's Guide to Cluster-Robust Inference",
+      "year": 2015,
+      "construction": "相同 DOI 的 URL 大小写及空白变化，弯引号改直引号",
+      "expected_status": "MATCH"
+    },
+    {
+      "id": "R07",
+      "doi": "10.0000/teaching-unverified",
+      "title": "Teaching Fixture Requiring Online Verification",
+      "year": 2026,
+      "construction": "格式可通过本例正则但不在两条缓存中的教学构造字符串；未做全球 DOI 存在性判定",
+      "expected_status": "NOT_IN_CACHE"
+    }
+  ]
+}

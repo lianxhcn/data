@@ -1,0 +1,21 @@
+{
+  "jsonrpc": "2.0",
+  "id": 60,
+  "method": "tools/call",
+  "params": {
+    "name": "data360_get_data",
+    "arguments": {
+      "database_id": "WB_WDI",
+      "indicator_id": "WB_WDI_NY_GDP_PCAP_KD",
+      "country_code": "CHN;IND",
+      "start_year": 2020,
+      "end_year": 2024,
+      "disaggregation_filters": {
+        "UNIT_MEASURE": "USD_K_2015"
+      },
+      "ref_area_filter": "none",
+      "limit": 100,
+      "offset": 0
+    }
+  }
+}

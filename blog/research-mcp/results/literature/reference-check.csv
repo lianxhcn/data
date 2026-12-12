@@ -1,0 +1,8 @@
+﻿id,normalized_doi,status,details,source_url,fulltext_support
+R01,10.3368/jhr.50.2.317,MATCH,DOI、规范化题名及出版年与缓存一致,https://api.crossref.org/works/10.3368/jhr.50.2.317,NOT_ASSESSED
+R02,10.3368/jhr.50.2.317,YEAR_MISMATCH,年份不同；本例采用的出版年为：2015,https://api.crossref.org/works/10.3368/jhr.50.2.317,NOT_ASSESSED
+R03,10.3368/jhr.50.2.317,TITLE_MISMATCH,题名不同；缓存题名为：A Practitioner’s Guide to Cluster-Robust Inference,https://api.crossref.org/works/10.3368/jhr.50.2.317,NOT_ASSESSED
+R04,10.1257/jep.31.2.87,TITLE_AND_YEAR_MISMATCH,题名不同；缓存题名为：Machine Learning: An Applied Econometric Approach；年份不同；本例采用的出版年为：2017,https://api.crossref.org/works/10.1257/jep.31.2.87,NOT_ASSESSED
+R05,not-a-doi,DOI_FORMAT_ERROR,不符合本例采用的常见 DOI 字符串格式,,NOT_ASSESSED
+R06,10.3368/jhr.50.2.317,MATCH,DOI、规范化题名及出版年与缓存一致,https://api.crossref.org/works/10.3368/jhr.50.2.317,NOT_ASSESSED
+R07,10.0000/teaching-unverified,NOT_IN_CACHE,本文缓存未收录，须在线查证；不能判定为不存在,,NOT_ASSESSED

@@ -1,0 +1,29 @@
+{
+  "verification_date": "2026-12-12",
+  "platform": "Linux",
+  "python": "3.12.16",
+  "stata_executables_on_path": {
+    "stata": null,
+    "stata-se": null,
+    "stata-mp": null,
+    "xstata": null,
+    "StataSE": null,
+    "StataMP": null
+  },
+  "data_bytes": 12766,
+  "data_sha256": "32254db8bef87c718d787dc77e9450bc54d743dfc70da78e9f92df489aa86fd1",
+  "static_dependency_commands": 20,
+  "static_dependency_resolved": 20,
+  "static_dependency_builtin": 20,
+  "article_han_characters": 3506,
+  "article_fullwidth_parentheses": false,
+  "article_sections": [
+    "## 1. 能运行回归之后，还要核对什么",
+    "## 2. 在同一台电脑上建立连接",
+    "## 3. 用一项简单回归建立结果基准",
+    "## 4. 把一次对话变成可复查的分析",
+    "## 5. 如何定位失败，以及何时不必使用 MCP",
+    "## 6. 本文的核验范围与参考资料"
+  ],
+  "scope": "Source review + NumPy OLS + static Stata dependency audit. No Stata runtime or MCP end-to-end execution."
+}

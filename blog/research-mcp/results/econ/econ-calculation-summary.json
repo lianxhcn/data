@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "python": "3.12.16",
+  "pandas": "2.2.3",
+  "matplotlib": "3.10.8",
+  "inputs": [
+    {
+      "path": "evidence/econ/fred-cpi.response",
+      "sha256": "37654b91d1f7b3ce6a13938f86e30d5db23754457b479584e345d267580c15d4",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL&cosd=2019-01-01&coed=2024-12-31",
+      "retrieved_utc": "2026-12-12T14:29:15.421174+00:00"
+    },
+    {
+      "path": "evidence/econ/fred-unrate.response",
+      "sha256": "f48a2e5e3ee35fdb32b21d7dfdd98f1e2ed4a0f270390d8e51461e999a36b90f",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&cosd=2019-01-01&coed=2024-12-31",
+      "retrieved_utc": "2026-12-12T14:30:32.247247+00:00"
+    },
+    {
+      "path": "evidence/econ/mcp-session/10-gdp-data-explicit.response.txt",
+      "sha256": "5d7037e40f0403c5328580f02796c7ced45a3de1d31c9a5fdf0d40304b15d392",
+      "url": "https://maimcpext.worldbank.org/ext/data360/mcp",
+      "retrieved_utc": "2026-12-12T14:34:02.939472+00:00"
+    }
+  ],
+  "gdp_rows": 10,
+  "gdp_cumulative_change_pct_2020_2024": {
+    "CHN": 24.076769651861675,
+    "IND": 31.017516852823903
+  },
+  "fred_months": 72,
+  "fred_analysis_months": 60,
+  "raw_missing": {
+    "CPIAUCSL": 0,
+    "UNRATE": 0
+  },
+  "inflation_first_12_months_missing": 12,
+  "inflation_analysis_missing": 0,
+  "cpi_2021_06": 270.654,
+  "cpi_2022_06": 294.957,
+  "inflation_2022_06_pct": 8.979361103105798,
+  "unrate_2020_03_pct": 4.4,
+  "unrate_2020_04_pct": 14.8,
+  "unrate_2020_04_mom_pp": 10.4
+}

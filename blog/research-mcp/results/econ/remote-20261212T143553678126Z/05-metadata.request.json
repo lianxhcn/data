@@ -1,0 +1,14 @@
+{
+  "jsonrpc": "2.0",
+  "id": 51,
+  "method": "tools/call",
+  "params": {
+    "name": "data360_get_metadata",
+    "arguments": {
+      "database_id": "WB_WDI",
+      "indicator_id": "WB_WDI_NY_GDP_PCAP_KD",
+      "required_country": "CHN;IND",
+      "fetch_disaggregation": false
+    }
+  }
+}

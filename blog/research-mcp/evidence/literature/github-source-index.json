@@ -1,0 +1,51 @@
+[
+  {
+    "file": "zotero-readme.md",
+    "url": "https://github.com/54yyyu/zotero-mcp/blob/main/README.md",
+    "git_blob_sha": "4aefa40c8709a197d089675f809210063faab209",
+    "access_date": "2026-12-12",
+    "retrieval": "GitHub connector"
+  },
+  {
+    "file": "zotero-getting-started.md",
+    "url": "https://github.com/54yyyu/zotero-mcp/blob/main/docs/getting-started.md",
+    "git_blob_sha": "b48152d5d97c3ffdb110371b764f230764db50b8",
+    "access_date": "2026-12-12",
+    "retrieval": "GitHub connector"
+  },
+  {
+    "file": "zotero-cli.md",
+    "url": "https://github.com/54yyyu/zotero-mcp/blob/main/docs/cli.md",
+    "git_blob_sha": "fa42669ddb81f20d14c0190f3b0ad1043067ec9c",
+    "access_date": "2026-12-12",
+    "retrieval": "GitHub connector"
+  },
+  {
+    "file": "openalex-readme.md",
+    "url": "https://github.com/ourresearch/openalex-mcp-server/blob/main/README.md",
+    "git_blob_sha": "2b2662ee4869835cfe018e22d32e1f8889f1c5e1",
+    "access_date": "2026-12-12",
+    "retrieval": "GitHub connector"
+  },
+  {
+    "file": "zotero-pyproject.toml",
+    "url": "https://github.com/54yyyu/zotero-mcp/blob/main/pyproject.toml",
+    "git_blob_sha": "1c50e66f38f1ee05fb00d98255ed902895b3271d",
+    "access_date": "2026-12-12",
+    "retrieval": "GitHub connector"
+  },
+  {
+    "file": "zotero-tools.md",
+    "url": "https://github.com/54yyyu/zotero-mcp/blob/main/docs/tools.md",
+    "git_blob_sha": "aacf03046eae3cf59954f2b617faa4357d931d66",
+    "access_date": "2026-12-12",
+    "retrieval": "GitHub connector"
+  },
+  {
+    "file": "zotero-changelog-excerpt.md",
+    "url": "https://github.com/54yyyu/zotero-mcp/blob/main/CHANGELOG.md",
+    "git_blob_sha": "96798b49bfcf2738114113a2beb7cdcb68b4bb15",
+    "access_date": "2026-12-12",
+    "retrieval": "GitHub connector"
+  }
+]

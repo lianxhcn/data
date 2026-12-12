@@ -1,0 +1,14 @@
+{
+  "jsonrpc": "2.0",
+  "id": 4,
+  "method": "tools/call",
+  "params": {
+    "name": "data360_search_indicators",
+    "arguments": {
+      "query": "GDP per capita constant 2015 US dollar",
+      "required_country": "CHN;IND",
+      "limit": 3,
+      "database": "WB_WDI"
+    }
+  }
+}

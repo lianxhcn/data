@@ -1,0 +1,16 @@
+{
+  "command": [
+    "python",
+    "code/econ-reproduce.py"
+  ],
+  "executed_utc": "2026-12-12T14:41:59.075377+00:00",
+  "returncode": 0,
+  "stdout": "PASS: 10 GDP observations; 72 monthly observations; 60 valid year-on-year changes.\n2020–2024 GDP per capita cumulative change (%): {'CHN': 24.07677, 'IND': 31.017517}\n                  CPIAUCSL  UNRATE  inflation_yoy_pct  unemployment_mom_pp\nobservation_date                                                          \n2020-04-01         256.032    14.8              0.313                 10.4\n2022-06-01         294.957     3.6              8.979                  0.0\n2024-12-01         317.604     4.1              2.871                 -0.1\nOutputs: /workspace/scratch/3430f02d78ef/mcp-series/results/econ\n",
+  "stderr": "",
+  "sha256": {
+    "code/econ-reproduce.py": "9bf9068b3573b78882e919f0755a123857e63a37a1ab724fbc7227841f865ee5",
+    "results/econ/econ-calculation-summary.json": "8ac4b0564026b578e1ee3f6c0a0ebe918358c75cbc3af7197e760e3ec0744089",
+    "results/econ/econ-gdp-index-20261212.png": "6b67bfa58652a4be3b811257491ffe55d6285b979afd7332bca9ac3e696dbf47",
+    "results/econ/econ-gdp-index-20261212.svg": "206d9e839c44a6e1de838566c5a0676d63990a21e49d7c76b6b0d5e703dfcf58"
+  }
+}

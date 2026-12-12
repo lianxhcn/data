@@ -1,0 +1,25 @@
+{
+  "verification_scope": "NumPy OLS only; no Stata runtime executed",
+  "source_url": "https://www.stata-press.com/data/r19/auto.dta",
+  "data_sha256": "32254db8bef87c718d787dc77e9450bc54d743dfc70da78e9f92df489aa86fd1",
+  "input_rows": 74,
+  "estimation_rows": 74,
+  "missing_excluded": 0,
+  "df_r": 71,
+  "model": "price = b_mpg*mpg + b_weight*weight + intercept + error",
+  "b": {
+    "mpg": -49.51222066634536,
+    "weight": 1.7465591583456934,
+    "_cons": 1946.06866796487
+  },
+  "se_ols": {
+    "mpg": 86.15603886718438,
+    "weight": 0.6413537894299889,
+    "_cons": 3597.0495987580666
+  },
+  "r2": 0.29338912319475285,
+  "fwl_weight": 1.7465591583457551,
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "worldbank-initialize",
+  "url": "https://maimcpext.worldbank.org/ext/data360/mcp",
+  "method": "POST",
+  "time_utc": "2026-12-12T14:29:06.651681+00:00",
+  "http_status": "200",
+  "exit_code": 0,
+  "stderr": "",
+  "bytes": 356,
+  "sha256": "bba2c496236d287ff9aab1cbeec41094b26c82911c434164939e1e52b2c41900",
+  "preview": "event: message\ndata: {\"jsonrpc\":\"2.0\",\"id\":1,\"result\":{\"protocolVersion\":\"2025-03-26\",\"capabilities\":{\"experimental\":{},\"logging\":{},\"prompts\":{\"listChanged\":true},\"resources\":{\"subscribe\":false,\"list"
+}

@@ -1,0 +1,18 @@
+HTTP/1.1 200 OK
+date: Sat, 12 Dec 2026 14:30:07 GMT
+
+HTTP/2 200 
+date: Sat, 12 Dec 2026 14:30:07 GMT
+content-type: application/json
+access-control-expose-headers: Link
+access-control-allow-headers: X-Requested-With, Accept, Accept-Encoding, Accept-Charset, Accept-Language, Accept-Ranges, Cache-Control
+access-control-allow-origin: *
+server: envoy
+x-rate-limit-limit: 5
+x-rate-limit-interval: 1s
+x-concurrency-limit: 1
+x-api-pool: public-single
+permissions-policy: interest-cohort=()
+strict-transport-security: max-age=31536000;
+x-envoy-upstream-service-time: 520
+

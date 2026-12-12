@@ -1,0 +1,10 @@
+{
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&cosd=2019-01-01&coed=2024-12-31",
+  "method": "GET",
+  "http_status": "200",
+  "exit_code": 0,
+  "stderr": "",
+  "bytes": 1108,
+  "retrieved_utc": "2026-12-12T14:30:32.247247+00:00",
+  "sha256": "f48a2e5e3ee35fdb32b21d7dfdd98f1e2ed4a0f270390d8e51461e999a36b90f"
+}

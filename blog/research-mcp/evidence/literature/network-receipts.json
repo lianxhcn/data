@@ -1,0 +1,22 @@
+[
+  {
+    "at_utc": "2026-12-12T14:30:07.654343+00:00",
+    "url": "https://api.crossref.org/works/10.1257/jep.31.2.87",
+    "method": "GET",
+    "status": "200",
+    "curl_exit": 0,
+    "stderr": "",
+    "bytes": 6672,
+    "sha256": "deca6683e8d441e562b06f69d7cbb38a89ef2019bfef909cc385d6efc87cbc5e"
+  },
+  {
+    "at_utc": "2026-12-12T14:30:13.111482+00:00",
+    "url": "https://mcp.openalex.org/mcp",
+    "method": "POST",
+    "status": "401",
+    "curl_exit": 0,
+    "stderr": "",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+]

@@ -1,0 +1,98 @@
+{
+  "data_origin": "真实 Crossref REST API 响应的选定字段；未人为修改元数据",
+  "raw_file_note": "raw_file 仅记录研究阶段保存原始响应的历史路径，原始响应不在交付包中；核验程序只读取本缓存和教学输入，不需要这些历史文件。raw_sha256 保留原始响应指纹。",
+  "records": [
+    {
+      "doi": "10.3368/jhr.50.2.317",
+      "title": "A Practitioner’s Guide to Cluster-Robust Inference",
+      "year": 2015,
+      "year_basis": "published-print.date-parts[0][0]",
+      "authors": [
+        {
+          "given": "A.",
+          "family": "Colin Cameron",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Douglas L.",
+          "family": "Miller",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "journal": "Journal of Human Resources",
+      "volume": "50",
+      "issue": "2",
+      "page": "317-372",
+      "source_url": "https://api.crossref.org/works/10.3368/jhr.50.2.317",
+      "doi_url": "https://doi.org/10.3368/jhr.50.2.317",
+      "retrieved_date": "2026-12-12",
+      "raw_file": "evidence/literature/crossref-cameron-miller.json",
+      "raw_file_in_package": false,
+      "raw_sha256": "e22762eb3da73161f3cda2ac5c6e66be327fd46ca2b8878428a58d5b0f208afd"
+    },
+    {
+      "doi": "10.1257/jep.31.2.87",
+      "title": "Machine Learning: An Applied Econometric Approach",
+      "year": 2017,
+      "year_basis": "published-print.date-parts[0][0]",
+      "authors": [
+        {
+          "given": "Sendhil",
+          "family": "Mullainathan",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Sendhil Mullainathan is the Robert C. Waggoner Professor of Economics, Harvard University, Cambridge, Massachusetts."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Jann",
+          "family": "Spiess",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Jann Spiess is a PhD candidate in Economics, Harvard University, Cambridge, Massachusetts."
+            }
+          ],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "journal": "Journal of Economic Perspectives",
+      "volume": "31",
+      "issue": "2",
+      "page": "87-106",
+      "source_url": "https://api.crossref.org/works/10.1257/jep.31.2.87",
+      "doi_url": "https://doi.org/10.1257/jep.31.2.87",
+      "retrieved_date": "2026-12-12",
+      "raw_file": "evidence/literature/crossref-mullainathan-spiess.json",
+      "raw_file_in_package": false,
+      "raw_sha256": "deca6683e8d441e562b06f69d7cbb38a89ef2019bfef909cc385d6efc87cbc5e"
+    }
+  ]
+}

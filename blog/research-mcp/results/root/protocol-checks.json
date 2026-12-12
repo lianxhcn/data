@@ -1,0 +1,106 @@
+{
+  "timestamp_utc": "2026-12-12T14:30:32.811996+00:00",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "mcp_sdk": "1.29.0",
+  "llm_calls": 0,
+  "scope": "deterministic_local_stdio_protocol_and_calculation",
+  "checks": [
+    {
+      "check": "initialize",
+      "passed": true,
+      "detail": "2025-11-25"
+    },
+    {
+      "check": "tool_discovery",
+      "passed": true,
+      "detail": [
+        "summarize_dataset"
+      ]
+    },
+    {
+      "check": "arithmetic_sales",
+      "passed": true,
+      "detail": {
+        "dataset_id": "demo-sales",
+        "column": "sales",
+        "n_rows": 6,
+        "n_observed": 5,
+        "n_missing": 1,
+        "mean": 18.0,
+        "min": 10.0,
+        "max": 30.0,
+        "unit": "教学单位",
+        "source_type": "teaching_constructed",
+        "input_sha256": "f565c9bdcc15434d0e0c8565dadcf25efccab730d4a64ee561ab4cfc84b05504"
+      }
+    },
+    {
+      "check": "path_equivalence_sales",
+      "passed": true,
+      "detail": "function == CLI == MCP, including file SHA-256"
+    },
+    {
+      "check": "arithmetic_cost",
+      "passed": true,
+      "detail": {
+        "dataset_id": "demo-sales",
+        "column": "cost",
+        "n_rows": 6,
+        "n_observed": 6,
+        "n_missing": 0,
+        "mean": 12.5,
+        "min": 8.0,
+        "max": 20.0,
+        "unit": "教学单位",
+        "source_type": "teaching_constructed",
+        "input_sha256": "f565c9bdcc15434d0e0c8565dadcf25efccab730d4a64ee561ab4cfc84b05504"
+      }
+    },
+    {
+      "check": "path_equivalence_cost",
+      "passed": true,
+      "detail": "function == CLI == MCP, including file SHA-256"
+    },
+    {
+      "check": "unknown_dataset",
+      "passed": true,
+      "detail": "server returned isError=true"
+    },
+    {
+      "check": "unknown_column",
+      "passed": true,
+      "detail": "server returned isError=true"
+    },
+    {
+      "check": "resource_discovery",
+      "passed": true,
+      "detail": "dataset dictionary available"
+    },
+    {
+      "check": "resource_read",
+      "passed": true,
+      "detail": {
+        "dataset_id": "demo-sales",
+        "source_type": "teaching_constructed",
+        "unit_of_observation": "store-month",
+        "store": "虚构商店 A 或 B",
+        "month": "月份字符串 YYYY-MM",
+        "sales": "销售额，教学单位；空白为缺失值，不能补零",
+        "cost": "成本，教学单位"
+      }
+    },
+    {
+      "check": "prompt_discovery",
+      "passed": true,
+      "detail": "audit_summary available"
+    },
+    {
+      "check": "prompt_read",
+      "passed": true,
+      "detail": "prompt retains provenance field"
+    }
+  ],
+  "passed": 12,
+  "total": 12
+}
