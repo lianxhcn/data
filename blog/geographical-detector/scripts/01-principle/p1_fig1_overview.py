@@ -2,23 +2,18 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch
-from matplotlib import font_manager
+from _style import setup, DEEP_BLUE, GOLD, LIGHT_GOLD, LIGHT_BLUE, INK, report
 
-plt.rcParams["font.sans-serif"] = ["Microsoft YaHei", "SimHei"]
-plt.rcParams["axes.unicode_minus"] = False
+setup()
 
-DEEP_BLUE = "#0F3D5C"
-GOLD = "#C99A2E"
-LIGHT_GOLD = "#F0E0B0"
-LIGHT_BLUE = "#B8CCDC"
-
+# 固定尺寸，原生 2025×1200
 fig, ax = plt.subplots(figsize=(13.5, 8), dpi=150)
 ax.set_xlim(0, 100)
 ax.set_ylim(0, 100)
 ax.axis("off")
 
 
-def box(x, y, w, h, fc, ec, lw=1.6, rounded=0.02):
+def box(x, y, w, h, fc, ec, lw=2.4, rounded=0.02):
     p = FancyBboxPatch(
         (x, y), w, h,
         boxstyle=f"round,pad=0,rounding_size={rounded*100}",
@@ -30,48 +25,47 @@ def box(x, y, w, h, fc, ec, lw=1.6, rounded=0.02):
 
 # 顶部主框
 box(30, 82, 40, 11, DEEP_BLUE, DEEP_BLUE)
-ax.text(50, 89.5, "地理探测器", ha="center", va="center",
-        color="white", fontsize=17, fontweight="bold")
-ax.text(50, 84.3, "Geographical Detector", ha="center", va="center",
-        color=LIGHT_GOLD, fontsize=11)
+ax.text(50, 89.8, "地理探测器", ha="center", va="center",
+        color="white", fontsize=38)
+ax.text(50, 84.4, "Geographical Detector", ha="center", va="center",
+        color=LIGHT_GOLD, fontsize=24)
 
 # 主干与分支连线
-ax.plot([50, 50], [70, 82], color=GOLD, lw=2)
+ax.plot([50, 50], [70, 82], color=GOLD, lw=3)
 xs = [12.5, 37.5, 62.5, 87.5]
-ax.plot([xs[0], xs[-1]], [70, 70], color=GOLD, lw=2)
+ax.plot([xs[0], xs[-1]], [70, 70], color=GOLD, lw=3)
 for x in xs:
-    ax.plot([x, x], [60, 70], color=GOLD, lw=2)
+    ax.plot([x, x], [60, 70], color=GOLD, lw=3)
 
-# 四个探测器方框
+# 四个探测器方框（精简文案，重新分配垂直坐标）
 cards = [
     ("因子探测器", "Factor Detector",
-     "因子 X 对 Y 的\n空间解释力有多大", "输出：q 值与显著性"),
+     "因子 X 对 Y\n解释力大小", "输出 q 值"),
     ("交互探测器", "Interaction Detector",
-     "两因子叠加后\n解释力增强还是减弱", "输出：五种交互关系"),
+     "两因子叠加\n解释力变化", "交互关系"),
     ("风险探测器", "Risk Detector",
-     "不同分层的\n均值是否存在差异", "输出：层对 t 检验矩阵"),
+     "分层均值\n是否有差异", "输出 t 检验"),
     ("生态探测器", "Ecological Detector",
-     "两因子解释力\n是否有显著差异", "输出：因子 F 检验矩阵"),
+     "两因子间\n解释力差异", "输出 F 检验"),
 ]
 for x, (name, en, q, out) in zip(xs, cards):
-    box(x - 11, 28, 22, 32, "white", DEEP_BLUE, lw=1.8)
+    box(x - 11, 25, 22, 35, "white", DEEP_BLUE, lw=2.6)
     # 标题色条
     box(x - 11, 53, 22, 7, DEEP_BLUE, DEEP_BLUE)
     ax.text(x, 56.5, name, ha="center", va="center",
-            color="white", fontsize=12.5, fontweight="bold")
-    ax.text(x, 49.5, en, ha="center", va="center",
-            color=GOLD, fontsize=9.5)
-    ax.text(x, 42, q, ha="center", va="center",
-            color="#1A1A1A", fontsize=10.5, linespacing=1.5)
-    ax.text(x, 32.5, out, ha="center", va="center",
-            color=DEEP_BLUE, fontsize=9.8, fontweight="bold")
+            color="white", fontsize=30)
+    ax.text(x, 48.5, en, ha="center", va="center",
+            color=GOLD, fontsize=22)
+    ax.text(x, 40, q, ha="center", va="center",
+            color=INK, fontsize=25, linespacing=1.5)
+    ax.text(x, 29, out, ha="center", va="center",
+            color=DEEP_BLUE, fontsize=24)
 
 # 底部共同逻辑说明
-box(18, 10, 64, 9, LIGHT_GOLD, GOLD, lw=1.4)
-ax.text(50, 14.5, "共同逻辑：以空间分层为输入，通过比较层内方差与整体方差完成推断",
-        ha="center", va="center", color=DEEP_BLUE, fontsize=11.5, fontweight="bold")
+box(10, 9, 80, 9, LIGHT_GOLD, GOLD, lw=2.2)
+ax.text(50, 13.5, "共同逻辑：分层后比较层内与整体方差",
+        ha="center", va="center", color=DEEP_BLUE, fontsize=27)
 
-plt.tight_layout()
 out = r"D:\doubao_project\blog-lianxh\地理探测器系列\01-原理篇\code\p1_fig1_overview.png"
-plt.savefig(out, dpi=150, bbox_inches="tight", facecolor="white")
-print("saved", out)
+plt.savefig(out, dpi=150, facecolor="white")
+report(out)
